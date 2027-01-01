@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f3eb"><title>اختبار الإمام أبي حنيفة النعمان</title>
+<style>
+:root{color-scheme:light;--bg:#f6f3eb;--paper:#fffdf9;--ink:#24382e;--green:#315b49;--muted:#57695d;--line:#dcdcd0;--gold:#c5a66b;--pale:#e7eee4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.75 Tahoma,Arial,sans-serif}main{max-width:760px;margin:auto;padding:20px 14px 36px}header{background:#294b40;border-radius:20px;color:white;padding:25px 22px;border-bottom:4px solid var(--gold)}h1{font-size:clamp(23px,5vw,32px);line-height:1.55;margin:5px 0 0}h2{font-size:24px;line-height:1.5;margin:0 0 15px}h3{font-size:20px;margin:0 0 8px}p{margin:0 0 14px}.eyebrow{font-size:15px;color:#eddfbd}.muted{color:var(--muted);font-size:16px}.panel{margin-top:16px;padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 3px 14px #253d2d09}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}.stat{background:var(--paper);border:1px solid var(--line);padding:11px 5px;text-align:center;border-radius:13px;font-size:15px;line-height:1.5}.stat b{display:block;color:var(--green);font-size:28px;line-height:1.4;font-variant-numeric:tabular-nums}button,input{font:inherit}button{border:1px solid transparent;border-radius:12px;background:var(--green);color:white;min-height:54px;padding:10px 20px;cursor:pointer;font-weight:bold}button.secondary{color:var(--green);background:var(--pale);border-color:#b9c9b9}button.outline{color:var(--green);background:var(--paper);border-color:#b9c9b9}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ad873f;outline-offset:3px}.full{display:block;width:100%;margin-top:14px}.name-label{display:block;font-weight:bold;margin:20px 0 8px}input[type=text]{width:100%;min-height:55px;border:2px solid #b4c3b4;border-radius:12px;padding:10px 14px;color:var(--ink);background:white;font-size:20px}.error{color:#982f2b;font-size:16px}.sticky{position:sticky;top:0;z-index:5;padding:9px 0;background:#f6f3ebfa}.status{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:16px}.timer{display:block;font-size:27px;font-weight:bold;direction:ltr;line-height:1.2;font-variant-numeric:tabular-nums}.timerbox{text-align:center;background:var(--paper);border:1px solid var(--line);padding:5px 14px;border-radius:12px}.timerbox.warn{background:#ffeadc;color:#8f341f;border-color:#e4b79d}.track{height:9px;background:#d9ded5;border-radius:10px;overflow:hidden;margin:10px 0 3px}.track span{height:100%;display:block;background:var(--green);transition:width .15s}.section{font-size:16px;font-weight:bold;color:var(--green);background:#e5ebe0;padding:9px 14px;border-radius:10px;margin-bottom:16px}.qmeta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:15px;margin-bottom:12px}.qmeta b{color:var(--green)}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-size:22px;font-weight:bold;line-height:1.7;padding:0;margin-bottom:16px;width:100%}.option{display:flex;align-items:flex-start;gap:12px;background:white;border:2px solid #e1e3d9;border-radius:12px;padding:13px 15px;margin:10px 0;cursor:pointer;font-size:19px;line-height:1.65;min-height:56px}.option:has(input:checked){border-color:var(--green);background:#e6efe4}.option input{accent-color:var(--green);width:23px;height:23px;flex:none;margin:5px 0 0}.letter{font-weight:bold;color:var(--green)}.controls{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;margin:16px 0 8px}.controls button{padding-inline:9px}.jump{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--paper)}summary{cursor:pointer;font-weight:bold;font-size:17px}.nav{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin:13px 0}.nav button{font-size:16px;min-height:43px;padding:0;min-width:0;background:#f3f2eb;color:var(--ink);border-color:#d6d7ce}.nav button.done{background:#dce9dc;border-color:#8ba990}.nav button.current{outline:3px solid var(--green);outline-offset:1px}.nav button[aria-current=true]{font-weight:bold}.nav-label{font-size:14px;color:var(--muted)}.result-score{font-size:60px;font-weight:bold;text-align:center;color:var(--green);line-height:1.3}.result-score small{font-size:23px}.center{text-align:center}.summary-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:17px}.result-status{background:#e8eee4;color:#264d38;border:1px solid #c1d0be;padding:13px;border-radius:12px;margin:14px 0;font-size:17px}.result-status.pending{background:#fff0d9;border-color:#e5ca9d;color:#714d20}.result-review article{margin-top:13px;border:1px solid var(--line);border-inline-start:5px solid #709179;background:var(--paper);border-radius:12px;padding:17px}.result-review article.wrong{border-inline-start-color:#a74d42}.result-review article.blank{border-inline-start-color:#b89a56}.answer{color:#265c40;background:#e8f1e7;border-radius:8px;padding:9px 12px}.wrong-text{color:#8f342b}.small-btn{padding:9px 14px;font-size:16px;min-height:46px}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.privacy{font-size:15px;color:var(--muted);margin:14px 0 0}.notice{font-size:15px;color:#905122}[hidden]{display:none!important}dialog{border:1px solid #c8d0c4;border-radius:18px;padding:24px;max-width:min(450px,94vw);background:var(--paper);color:var(--ink)}dialog::backdrop{background:#182d2590}dialog button{width:100%;margin-top:10px}@media(max-width:500px){body{font-size:18px}main{padding:12px 12px 30px}header{padding:20px 17px}.panel{padding:18px 15px}legend{font-size:21px}.option{font-size:18px;padding:12px 10px}.stat b{font-size:25px}.stat{font-size:14px}.nav{grid-template-columns:repeat(5,1fr)}.timer{font-size:25px}.status{font-size:15px}.summary-row{font-size:16px}}@media print{.sticky,button,.jump,dialog{display:none!important}.panel{box-shadow:none}.result-review article{break-inside:avoid}body{background:white}}
+
+/* Editorial exam reader: only the question pane scrolls. */
+:root{--bg:#f4efe5;--paper:#fffdf7;--ink:#203b38;--green:#214e49;--muted:#596b63;--line:#ded8c9;--gold:#ab8755;--pale:#e5eee7}
+body{background:radial-gradient(ellipse at 100% 0%,#e5e9dd 0,transparent 55%),var(--bg);font-family:Tahoma,Arial,sans-serif}
+main>header{position:relative;overflow:hidden;background:#214e49;border-radius:22px 22px 70px 22px;padding:34px 26px 38px;border-bottom:0;isolation:isolate}
+main>header::before,main>header::after{content:"";position:absolute;z-index:-1;width:165px;height:220px;border:1px solid #d5bd85a0;border-radius:90px 90px 0 0;left:-32px;top:-30px;transform:rotate(-18deg);pointer-events:none}
+main>header::after{left:-14px;top:-12px;width:135px;height:190px;opacity:.5}
+main>header .eyebrow{letter-spacing:.03em;color:#e7d4a9}
+#introStats .stat{border-radius:8px 8px 20px 20px;border-top:2px solid #b69a69}
+#welcome{border-radius:22px;box-shadow:none}
+body.exam-active{overflow:hidden;overscroll-behavior:none}
+body.exam-active main>header{display:none}
+#exam{position:fixed;inset:0;max-width:760px;margin-inline:auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px;padding: max(8px,env(safe-area-inset-top)) 12px max(9px,env(safe-area-inset-bottom));height:100%;height:100dvh;background:var(--bg)}
+#exam .sticky{position:relative;top:auto;background:transparent;padding:0 2px 3px;z-index:1}
+#exam .status{font-size:15px;align-items:center;gap:6px}
+#exam .timerbox{padding:4px 10px;border:1px solid #c8d4c8;border-radius:10px;background:#fffdf7}
+#exam .timerbox .muted{font-size:12px}
+#exam .timer{font-size:23px}
+#exam .timerbox.warn{background:#ffeadc;color:#8f341f;border-color:#e4b79d}
+#exam .track{height:5px;margin:6px 0 0;background:#d9ded3}
+#exam .track span{background:#428074}
+#exam #warning:empty{display:none}
+#exam #warning{font-size:12px;line-height:1.35}
+#questionPanel{margin:0;padding:16px 18px;overflow-y:auto;overscroll-behavior-y:contain;scrollbar-width:thin;min-height:0;box-shadow:none;border-radius:20px;background:var(--paper)}
+#questionPanel .section{font-size:14px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 9px;margin:0 0 10px;color:#527267;line-height:1.5}
+#questionPanel .qmeta{font-size:14px;margin:0 0 10px;align-items:center}
+#questionPanel .qmeta b{display:inline-flex;align-items:center;gap:7px}
+#questionPanel .qmeta b::before{content:"";width:13px;height:17px;border-radius:8px 8px 2px 2px;border:1.5px solid var(--gold);display:inline-block}
+#questionPanel legend{font-size:clamp(19px,4.7vw,23px);line-height:1.55;margin-bottom:12px}
+#questionPanel .option{margin:0 0 8px;border:1px solid #dcd9ce;border-radius:12px;min-height:49px;padding:10px 12px;font-size:clamp(17px,4.2vw,20px);line-height:1.6;gap:10px;background:#fff}
+#questionPanel .option input{width:21px;height:21px;margin-top:3px}
+#questionPanel .option:has(input:checked){background:#e2eee7;border:1px solid #397166;box-shadow:inset -3px 0 #397166}
+#questionPanel .letter{color:#87683f}
+#questionPanel #clear{width:auto;margin:8px 0 0;font-size:14px;min-height:38px;padding:5px 12px}
+#questionPanel #questionTip{font-size:13px;margin:6px 0 0!important;line-height:1.5}
+#examFooter{position:relative;background:var(--bg);min-width:0;padding:0 2px;z-index:4}
+#examFooter .controls{margin:0 0 5px;grid-template-columns:1fr 1.55fr;gap:8px}
+#examFooter .controls button{min-height:53px;font-size:18px;border-radius:14px;padding:8px 7px}
+#examFooter #next{background:#214e49;box-shadow:0 2px 0 #183a37}
+#examFooter #prev{background:#fdfbf4;border-color:#cdd5c9}
+#examFooter .footerLinks{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#examFooter .footerLinks button{min-height:39px;font-size:14px;font-weight:bold;background:transparent;color:var(--green);border:0;padding:4px 8px}
+#examFooter #submit{margin:0;width:auto;color:#805e38}
+#examFooter .jump{position:absolute;bottom:100%;left:0;right:0;margin:0 0 8px;padding:14px;background:var(--paper);box-shadow:0 8px 35px #203b3838;border-radius:16px;max-height:58dvh;overflow:auto;z-index:9}
+#examFooter .jump summary{font-size:15px}
+#examFooter .nav{grid-template-columns:repeat(8,1fr);gap:5px}
+#examFooter .nav button{min-height:37px;font-size:15px}
+#examFooter .nav button.current{outline:2px solid #214e49}
+#examFooter .jump:not([open]){display:none}
+@media(min-width:650px){#exam{padding-inline:20px;gap:12px}#questionPanel{padding:22px 28px}#examFooter .controls button{min-height:58px}}
+@media(max-height:500px){#exam{gap:4px;padding-top:4px;padding-bottom:4px}#examFooter .controls button{min-height:43px}#examFooter .footerLinks button{min-height:32px}#questionPanel{padding:10px 12px}}
+@media print{body.exam-active{overflow:visible}#examFooter{display:none!important}}
+
+#skipNotice{font-size:14px;line-height:1.45;color:#805e38;background:#fff0d9;border:1px solid #e8d5af;padding:6px 10px;border-radius:9px;margin:0 0 5px}#examFooter .nav button.skipped{background:#fff0d9;border-color:#c5a36d}#examFooter #next{touch-action:manipulation}#examFooter #submit[hidden]{display:none!important}
+/* Review folio and result certificate */
+#confirm{width:min(640px,96vw);max-width:96vw;max-height:92dvh;padding:0;overflow:auto;border:1px solid #d5ccba;border-radius:22px;background:#fffdf7;box-shadow:0 18px 70px #142b3466}
+#confirm .review-head{position:sticky;top:0;z-index:2;background:#214e49;color:#fff;padding:19px 21px 17px;border-radius:20px 20px 0 0}
+#confirm .review-head h2{margin:0;color:white;font-size:23px}
+#confirm .review-kicker{color:#e6d2a8;font-size:13px;font-weight:bold}
+#confirm .review-timer{font-size:14px;color:#f8e9c9;margin:6px 0 0}
+#reviewBody{padding:16px 18px}
+#confirmText{font-size:17px;line-height:1.55;margin-bottom:12px}
+.review-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0 16px}
+.review-counts>div{border:1px solid #ded8c9;padding:9px 4px;border-radius:10px;text-align:center;font-size:13px;line-height:1.4;background:#f6f1e7}
+.review-counts b{display:block;font-size:25px;font-variant-numeric:tabular-nums;color:#214e49}
+.review-counts .missing-count b{color:#805e38}
+.review-section{margin:16px 0}
+.review-section h3{display:flex;justify-content:space-between;align-items:center;font-size:17px;margin:0 0 8px;gap:8px}
+.review-section h3 span{font-size:13px;color:var(--muted);font-weight:normal}
+.review-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#confirm .review-grid button{margin:0;min-height:44px;padding:4px 0;border-radius:9px;font-size:16px;border:1px solid #d0caba;background:#f7f3e8;color:#805e38;line-height:1.2}
+#confirm .review-grid button.answered{background:#e4eee6;border-color:#94af9d;color:#214e49}
+#confirm .review-grid button.marked{border:2px solid #977039}
+#confirm .review-grid button span{display:block;font-size:11px;line-height:1}
+#confirm .review-key{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+#confirm .review-actions{position:sticky;bottom:0;background:#fffdf7;border-top:1px solid #ded8c9;padding:10px 18px max(12px,env(safe-area-inset-bottom));display:grid;gap:7px}
+#confirm .review-actions button{margin:0;min-height:48px;font-size:16px}
+#confirm .review-actions .outline{min-height:43px}
+#examFooter #reviewOpen{white-space:nowrap}
+#flag{min-height:44px;padding:7px 12px;font-size:15px;margin-top:8px;border-color:#c9b894}
+#flag[aria-pressed=true]{background:#f4e7c9;color:#795623;border-color:#a88449}
+#skipNotice{max-height:44px;overflow:auto}
+body.result-active main>header,body.result-active #introStats{display:none}
+#results{max-width:650px;margin:0 auto}
+.result-folio{position:relative;overflow:hidden;background:#fffdf7;border:1px solid #d8cdb8;border-radius:24px;padding:0;box-shadow:0 9px 35px #203b3810;margin-top:0}
+.result-top{position:relative;background:#214e49;color:#fff;text-align:center;padding:23px 20px 20px;isolation:isolate;overflow:hidden}
+.result-top:after{content:"";position:absolute;z-index:-1;left:-32px;top:-35px;width:160px;height:210px;border:1px solid #d7bd85a0;border-radius:90px 90px 0 0;transform:rotate(-18deg)}
+.result-top .kicker{color:#e8d2a2;font-size:14px;letter-spacing:.02em}
+.result-top h2{margin:6px 0 3px;color:white;font-size:24px;line-height:1.45;overflow-wrap:anywhere}
+.result-top p{font-size:14px;color:#f0e5d1;margin:0}
+.result-inner{padding:22px 22px 17px}
+.score-ring{--score:0%;width:174px;height:174px;margin:0 auto 18px;border-radius:50%;background:conic-gradient(#35695a var(--score),#e8e4d8 0);padding:9px;display:grid;place-items:center}
+.score-ring>div{width:100%;height:100%;border-radius:50%;background:#fffdf7;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.score-ring strong{font-size:44px;line-height:1.1;color:#214e49;font-variant-numeric:tabular-nums}
+.score-ring small{font-size:15px;color:var(--muted)}
+.result-breakdown{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:16px 0}
+.result-breakdown>div{padding:10px 3px;background:#f1eee5;border-radius:12px;text-align:center;font-size:14px}
+.result-breakdown b{display:block;font-size:24px;line-height:1.4;color:#214e49}
+.result-breakdown .wrong-count b{color:#954b3e}
+.result-breakdown .blank-count b{color:#805e38}
+.part-score{margin:12px 0}
+.part-score>div:first-child{display:flex;justify-content:space-between;gap:6px;font-size:15px;font-weight:bold}
+.part-track{height:8px;border-radius:10px;background:#e8e4d8;overflow:hidden;margin-top:6px}
+.part-track i{display:block;height:100%;border-radius:10px;background:#537e70}
+.result-meta{font-size:13px;color:var(--muted);text-align:center;margin:15px 0 0}
+.result-folio .result-status{font-size:15px;margin:14px 0 0;text-align:center}
+.result-actions{margin-top:13px;display:grid;gap:9px}
+.result-actions button{margin:0;min-height:48px;font-size:16px}
+.result-actions .two button{width:100%;padding-inline:6px}
+.result-review{margin:14px 0}
+.result-review summary{font-size:17px}
+.result-review .review-filter{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.result-review .review-filter button{min-height:44px;padding:5px 10px;font-size:14px;border:1px solid #c9d2c8;background:#fffdf7;color:#214e49}
+.result-review .review-filter button[aria-pressed=true]{background:#214e49;color:white}
+@media(min-width:500px){.review-grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+@media(max-width:380px){#reviewBody,.result-inner{padding:13px}#confirm .review-head{padding:14px}#confirm .review-actions{padding:8px 13px}#examFooter .footerLinks button{padding-inline:4px;font-size:13px}}
+@media print{body.result-active main{padding:0}body.result-active #results{max-width:100%}.result-actions,.result-review{display:none!important}.result-folio{box-shadow:none;break-inside:avoid}.result-top,.score-ring,.part-track i{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+.review-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.receipt-seal{width:90px;height:90px;border:2px solid #b99a65;border-radius:50%;margin:12px auto 22px;display:grid;place-items:center;color:#214e49;background:#e4eee6;font-size:45px}.result-inner #sendResult{margin-top:12px}
+#questionPanel select{font:inherit;display:block;width:100%;min-height:48px;border:1px solid #cdd5c9;border-radius:10px;background:#fff;color:var(--ink);padding:8px;margin-top:6px}
+.matchRow{border:1px solid #ded8c9;border-radius:12px;background:#fff;padding:10px;margin-bottom:9px;font-size:17px;line-height:1.5}
+.matchRow label{font-weight:bold;display:block}.orderBtn{display:flex;width:100%;text-align:right;align-items:center;gap:8px;min-height:48px;font-weight:normal;font-size:17px;line-height:1.5;padding:10px 12px;background:white;color:var(--ink);border:1px solid #dcd9ce;margin-bottom:8px}
+.orderBtn.chosen{background:#e2eee7;border-color:#397166}.orderRank{flex:none;background:#214e49;color:white;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;font-size:15px}
+.orderLabel{font-size:15px;font-weight:bold;color:var(--muted);margin:8px 0}.syncBadge{font-size:12px;color:#527267;margin-top:3px}
+#questionPanel .option:has(input:disabled){opacity:.6}
+@media(max-width:500px){#questionPanel{padding:14px 12px}.matchRow{font-size:16px}.orderBtn{font-size:16px}}
+</style></head><body><main>
+<header><div class="eyebrow">اختبار إلكتروني • التجديد والثقافة</div><h1>الإمام أبو حنيفة النعمان</h1></header>
+<div class="stats" id="introStats"><div class="stat"><b>20</b>سؤالاً</div><div class="stat"><b>12</b>دقائق</div><div class="stat"><b>100</b>علامة</div></div>
+<section id="welcome" class="panel"><h2 id="welcomeTitle">أهلاً بكِ</h2><p id="welcomeText">اكتبي اسمكِ الكامل ثم اضغطي «بدء الاختبار».</p><form id="nameForm"><label class="name-label" for="studentName">اسم الطالبة الكامل <span aria-hidden="true">*</span></label><input id="studentName" name="studentName" type="text" autocomplete="name" placeholder="اكتبي اسمكِ هنا" maxlength="120" required aria-describedby="nameError"><p class="error" id="nameError" hidden></p><button class="full" id="start" type="submit">بدء الاختبار</button></form><hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3>طريقة الاختبار</h3><p>ستجدين اختيارًا من متعدد، وصحًا أو خطأ، ومطابقة، وترتيبًا. اتبعي تعليمات كل سؤال، ثم اضغطي «السؤال التالي». يمكنكِ العودة وتعديل الإجابات.</p><p id="roundInstructions"></p><p class="privacy">يُستخدم اسمكِ وإجاباتكِ ودرجتكِ لتسجيل نتيجة الاختبار ومراجعتها من المعلمة.</p><p id="storageWarning" class="notice" hidden>لا يمكن حفظ المحاولة في هذا المتصفح. تجنبي إغلاق الصفحة أو تحديثها.</p></section>
+<section id="exam" hidden><div class="sticky"><div class="status"><div><strong id="progressText"></strong><div id="warning" class="notice" aria-live="polite"></div></div><div class="timerbox" id="timerbox"><span class="muted">الوقت المتبقي</span><span id="timer" class="timer">12:00</span></div></div><div class="track" role="progressbar" aria-label="الأسئلة المجابة" aria-valuemin="0" aria-valuemax="20" id="progress"><span id="bar"></span></div></div><div class="panel" id="questionPanel"><div class="section" id="sectionName"></div><div class="qmeta"><b id="qNumber"></b></div><fieldset id="question"></fieldset><button id="clear" class="outline full small-btn" hidden>إلغاء الإجابة</button><p class="muted" id="questionTip" style="margin:12px 0 0"></p></div><footer id="examFooter"><div class="controls"><button id="prev" class="secondary">السؤال السابق</button><button id="next">السؤال التالي</button></div><div id="skipNotice" role="status" aria-live="polite" hidden></div><div class="footerLinks"><button id="jumpToggle" type="button" aria-expanded="false" aria-controls="jumpPanel">☷  قائمة الأسئلة</button><button id="reviewOpen" type="button">مراجعة الإجابات</button><button id="submit" type="button" hidden>تسليم الاختبار</button></div><details id="jumpPanel" class="jump"><summary>إغلاق قائمة الأسئلة</summary><div id="nav" class="nav"></div><div class="nav-label">الأخضر = تمت الإجابة • الذهبي = سؤال متروك • الإطار = السؤال الحالي</div><button id="unanswered" class="secondary full small-btn">الانتقال إلى أول سؤال غير مجاب</button></details></footer></section>
+<section id="results" hidden></section><dialog id="confirm" aria-labelledby="confirmTitle"><div class="review-head"><div class="review-kicker">التجديد والثقافة • المراجعة</div><h2 id="confirmTitle">راجعي محاولتكِ</h2><p id="reviewTimer" class="review-timer">الوقت المتبقي 12:00</p></div><div id="reviewBody"><p id="confirmText"></p><div id="reviewCounts" class="review-counts"></div><div class="review-key"><span>✓ مجابة</span><span>○ غير مجابة</span></div><div id="reviewMap"></div></div><div class="review-actions"><button id="yes">تسليم الاختبار نهائياً</button><button id="reviewMissing" class="secondary">العودة إلى أول سؤال غير مجاب</button><button id="no" class="outline">متابعة الاختبار</button></div></dialog></main>
+<script>
+const RESULTS_ENDPOINT='https://lklmaioorbonivzgdjfk.supabase.co/functions/v1/submit-exam-round';
+const TEACHER_ENDPOINT='https://lklmaioorbonivzgdjfk.supabase.co/functions/v1/teacher-results-private';
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),examCode=params.get('exam'),roundId=params.get('round'),meta={omar:{title:'عمر بن عبد العزيز',n:20,d:420,max:50,point:2.5},hasan:{title:'الحسن البصري',n:16,d:420,max:40,point:2.5},hanifa:{title:'الإمام أبو حنيفة النعمان',n:20,d:720,max:100,point:5}}[examCode]||{title:'اختبار',n:20,d:720,max:100,point:5}, N=meta.n,DURATION=meta.d,storageKey='tabieen-round-'+roundId;document.title='اختبار '+meta.title;document.querySelector('header h1').textContent=meta.title;document.querySelectorAll('#introStats b').forEach((b,i)=>b.textContent=[N,DURATION/60,meta.max][i]);$('progress').setAttribute('aria-valuemax',N);$('timer').textContent=String(DURATION/60).padStart(2,'0')+':00';
+$('roundInstructions').textContent='لديكِ '+(DURATION/60)+' دقائق، ولكل سؤال '+meta.point+' درجات. تُحفظ الإجابات الرسمية تلقائيًا عند الاتصال بالإنترنت.';
+const previewToken=new URLSearchParams(location.hash.slice(1)).get('preview'),preview=!!previewToken;
+let bank=[],state=null,storageOK=true,interval,starting=false,saving=false,savingPromise=null,saveTimer,lastCheck=0,checking=false,sending=false;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const uuid=()=>crypto.randomUUID(),secret=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
+const testName=n=>/(تجربة|تجربه|تجربو)/.test(String(n||'').normalize('NFKC').replace(/[\u064B-\u065F\u0670\u0640]/g,''));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fresh=name=>({id:uuid(),secret:secret(),name,index:0,answers:Array(N).fill(null),revision:0,savedRevision:0,visited:[],submitted:false,delivery:'pending'});
+function valid(s){return s&&typeof s.id==='string'&&typeof s.secret==='string'&&typeof s.name==='string'&&Array.isArray(s.answers)&&s.answers.length===N&&Number.isInteger(s.revision)}
+if(!preview){try{localStorage.setItem(storageKey+'test','1');localStorage.removeItem(storageKey+'test');const s=JSON.parse(localStorage.getItem(storageKey));if(valid(s))state=s}catch{storageOK=false;$('storageWarning').hidden=false}}
+function persist(){if(preview||!state)return;try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{storageOK=false;$('storageWarning').hidden=false}}
+function reset(){if(!state?.submitted||state.delivery!=='received'||(!preview&&!testName(state.name)))return false;const name=state.name;state=null;if(!preview)try{localStorage.removeItem(storageKey)}catch{}welcome();$('studentName').value=name;return true}
+async function api(action,extra={}){const data={action,round:roundId,...extra};if(state)Object.assign(data,{id:state.id,secret:state.secret});const r=await fetch(RESULTS_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(data),cache:'no-store',signal:AbortSignal.timeout?AbortSignal.timeout(15000):undefined});const j=await r.json();if(!r.ok||!j.ok){const e=Error(j.code||'unavailable');e.code=j.code;throw e}return j}
+async function previewBank(){const r=await fetch(TEACHER_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({token:previewToken,exam:examCode,action:'round-preview'}),cache:'no-store'});const j=await r.json();if(!r.ok||!j.ok)throw Error('preview');return j.bank}
+async function previewGrade(){const r=await fetch(TEACHER_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({token:previewToken,exam:examCode,action:'round-preview-grade',answers:state.answers}),cache:'no-store'});const j=await r.json();if(!r.ok||!j.ok)throw Error('preview');return j}
+function layoutValid(x){return Array.isArray(x)&&x.length===N&&new Set(x.map(a=>a.id)).size===N&&x.every(a=>bank[a.id]&&Array.isArray(a.order)&&a.order.length===bank[a.id].options.length&&new Set(a.order).size===a.order.length&&a.order.every(i=>Number.isInteger(i)&&i>=0&&i<a.order.length))}
+function makeLayout(){return shuffle(bank.map(q=>({id:q.id,order:q.kind==='tf'?[0,1]:shuffle(q.options.map((_,i)=>i))})))}
+function complete(q,a){if(a==null)return false;if(q.kind==='single'||q.kind==='tf')return Number.isInteger(a);return Array.isArray(a)&&a.length===q.required&&a.every(x=>x!==null)}
+function done(i){const q=bank[state.layout[i].id];return complete(q,state.answers[q.id])}
+function count(){return state.layout.filter((_,i)=>done(i)).length}
+function firstMissing(){return state.layout.findIndex((_,i)=>!done(i))}
+function welcome(){document.body.classList.remove('exam-active','result-active');clearInterval(interval);$('welcome').hidden=false;$('introStats').hidden=false;$('exam').hidden=true;$('results').hidden=true;$('welcomeTitle').textContent=preview?'معاينة خاصة للإدارة':state?.layout?'أكملي اختباركِ':'أهلاً بكِ';$('welcomeText').textContent=preview?'عرض النتيجة للمديرة فور الانتهاء، دون حفظها في قاعدة البيانات.':state?.layout?'يمكنكِ متابعة محاولتكِ الحالية.':'اكتبي اسمكِ الكامل ثم اضغطي «بدء الاختبار».';$('start').textContent=preview?'بدء المعاينة':state?.layout?'متابعة الاختبار':'بدء الاختبار';window.scrollTo(0,0)}
+function message(t){$('nameError').textContent=t;$('nameError').hidden=false}
+async function begin(name){if(starting)return;starting=true;$('start').disabled=true;$('start').textContent='جارٍ التحميل…';$('nameError').hidden=true;
+try{
+if(!state||(!state.layout&&state.name!==name))state=fresh(name);persist();
+if(state.submitted){showResults();return}
+let j;
+if(preview){bank=await previewBank();j={bank,answers:state.answers,revision:state.revision,expires:Date.now()+DURATION*1000,server_now:Date.now()}}
+else {const info=await api('status');if(info.exam!==examCode||info.question_count!==N)throw Error('invalid');j=await api('start',{name:state.name});}
+if(j.submitted){state.submitted=true;state.delivery='received';persist();showResults();return}
+if(!Array.isArray(j.bank)||j.bank.length!==N||!j.bank.every((q,i)=>q.id===i&&typeof q.q==='string'&&Array.isArray(q.options)&&['single','tf','multi','match','order'].includes(q.kind)))throw Error('bank');
+bank=j.bank;
+if(!layoutValid(state.layout))state.layout=makeLayout();
+if(j.revision>=state.revision){state.answers=j.answers;state.revision=j.revision}state.savedRevision=j.revision;
+state.end=Date.now()+Math.max(0,j.expires-j.server_now);state.index=Math.max(0,Math.min(N-1,state.index||0));state.visited=state.visited||[];persist();showExam();queueSave();
+}catch(e){if(e.code==='closed'){message('الاختبار مغلق حاليًا. ستتاح الأسئلة عند فتحه من الإدارة.');if(!state?.layout){state=null;try{localStorage.removeItem(storageKey)}catch{}}}else message('تعذّر الاتصال بالاختبار. تحققي من الإنترنت وحاولي مجددًا.')}
+finally{starting=false;$('start').disabled=false;$('start').textContent=preview?'بدء المعاينة':state?.layout?'متابعة الاختبار':'بدء الاختبار'}}
+$('nameForm').onsubmit=e=>{e.preventDefault();const name=$('studentName').value.trim().replace(/\s+/g,' ');if(name.length<2||!/[\p{L}]/u.test(name)){message('يرجى كتابة اسمكِ الصحيح.');$('studentName').focus();return}begin(name)};
+function showExam(){document.body.classList.remove('result-active');document.body.classList.add('exam-active');$('welcome').hidden=true;$('introStats').hidden=true;$('results').hidden=true;$('exam').hidden=false;render();clearInterval(interval);interval=setInterval(tick,250);tick();$('questionPanel').scrollTop=0}
+function current(){const l=state.layout[state.index];return [bank[l.id],l.order,state.answers[l.id]]}
+function render(keepScroll=false){const top=$('questionPanel').scrollTop,[q,order,a]=current();const i=state.index;if(!state.visited.includes(i)){state.visited.push(i);persist()}
+const type={single:'اختيار إجابة واحدة',tf:'صح أو خطأ',multi:'اختاري '+q.required+' إجابات',match:'مطابقة • اختاري لكل عبارة ما يناسبها',order:'ترتيب • اضغطي حسب التسلسل الصحيح'}[q.kind];
+$('sectionName').textContent=type+' • '+meta.point+' درجات';$('qNumber').textContent='السؤال '+(i+1)+' من '+N;
+let inner='<legend>'+esc(q.q)+'</legend>';
+if(['single','tf','multi'].includes(q.kind)){const multi=q.kind==='multi',selected=Array.isArray(a)?a:[];inner+=order.map((v,j)=>'<label class="option"><input type="'+(multi?'checkbox':'radio')+'" name="choice" value="'+v+'" '+((multi?selected.includes(v):a===v)?'checked':'')+(multi&&selected.length>=q.required&&!selected.includes(v)?' disabled':'')+'><span>'+esc(q.options[v])+'</span></label>').join('')}
+else if(q.kind==='match'){const selected=Array.isArray(a)?a:Array(q.required).fill(null);inner+=q.items.map((item,j)=>'<div class="matchRow"><label for="match'+j+'">'+esc(item)+'</label><select id="match'+j+'" data-match="'+j+'"><option value="">اختاري من القائمة</option>'+order.map(v=>'<option value="'+v+'" '+(selected[j]===v?'selected':'')+(selected[j]!==v&&selected.includes(v)?' disabled':'')+'>'+esc(q.options[v])+'</option>').join('')+'</select></div>').join('')}
+else {const selected=Array.isArray(a)?a:[];inner+='<div class="orderLabel">ترتيبكِ الحالي</div>'+(selected.length?selected.map((v,j)=>'<button class="orderBtn chosen" type="button" data-remove="'+j+'"><span class="orderRank">'+(j+1)+'</span><span>'+esc(q.options[v])+'</span></button>').join(''):'<p class="muted">اختاري العنصر الأول من القائمة أدناه.</p>')+'<div class="orderLabel">العناصر المتبقية</div>'+order.filter(v=>!selected.includes(v)).map(v=>'<button class="orderBtn" type="button" data-order="'+v+'">'+esc(q.options[v])+'</button>').join('')}
+$('question').innerHTML=inner;$('clear').hidden=a===null;$('prev').disabled=i===0;$('next').textContent=i===N-1?'مراجعة وتسليم':'السؤال التالي';$('questionTip').textContent=q.kind==='order'?'للتعديل اضغطي على أحد العناصر المرتّبة لإعادته إلى القائمة.':q.kind==='multi'?'تم اختيار '+(Array.isArray(a)?a.length:0)+' من '+q.required: q.kind==='match'?'اختاري دورًا أو صفة مختلفة لكل عبارة.':'يمكنكِ تعديل اختياركِ قبل التسليم.';
+if(keepScroll)$('questionPanel').scrollTop=top;updateProgress()}
+function updateProgress(){const n=count(),partial=state.visited.filter(i=>i!==state.index&&!done(i)).sort((a,b)=>a-b);$('skipNotice').hidden=!partial.length;$('skipNotice').textContent=partial.length?'أسئلة غير مكتملة: '+partial.map(i=>i+1).join('، '):'';$('progressText').textContent='أكملتِ '+n+' من '+N+' سؤالًا';$('bar').style.width=n/N*100+'%';$('progress').setAttribute('aria-valuenow',n);$('nav').innerHTML=state.layout.map((l,i)=>'<button type="button" class="'+(done(i)?'done ':state.visited.includes(i)&&i!==state.index?'skipped ':'')+(i===state.index?'current':'')+'" data-i="'+i+'" aria-current="'+(i===state.index)+'">'+(i+1)+'</button>').join('');$('unanswered').disabled=n===N}
+function go(i){if(!state||state.submitted)return;if(Date.now()>=state.end)return finish(true);state.index=Math.max(0,Math.min(N-1,i));persist();render();$('questionPanel').scrollTop=0}
+function setAnswer(a){if(!state||state.submitted)return;if(Date.now()>=state.end)return finish(true);const [q]=current();state.answers[q.id]=Array.isArray(a)&&(a.length===0||a.every(x=>x===null))?null:a;state.revision++;persist();render(true);queueSave()}
+$('question').onchange=e=>{const [q,,a]=current();if(e.target.matches('input[type=radio]'))setAnswer(+e.target.value);else if(e.target.matches('input[type=checkbox]')){let v=Array.isArray(a)?a.slice():[];const i=+e.target.value;if(e.target.checked&&!v.includes(i)&&v.length<q.required)v.push(i);else if(!e.target.checked)v=v.filter(x=>x!==i);setAnswer(v.sort((a,b)=>a-b))}else if(e.target.matches('select[data-match]')){const v=Array.isArray(a)?a.slice():Array(q.required).fill(null);v[+e.target.dataset.match]=e.target.value===''?null:+e.target.value;setAnswer(v)}};
+$('question').onclick=e=>{const b=e.target.closest('button[data-order],button[data-remove]');if(!b)return;const [q,,a]=current(),v=Array.isArray(a)?a.slice():[];if(b.dataset.order!==undefined)v.push(+b.dataset.order);else v.splice(+b.dataset.remove,1);setAnswer(v)};
+$('clear').onclick=()=>setAnswer(null);$('prev').onclick=()=>go(state.index-1);$('next').onclick=()=>state.index===N-1?showReview():go(state.index+1);$('jumpToggle').onclick=()=>{$('jumpPanel').open=!$('jumpPanel').open};$('jumpPanel').ontoggle=()=>$('jumpToggle').setAttribute('aria-expanded',String($('jumpPanel').open));$('nav').onclick=e=>{const b=e.target.closest('button[data-i]');if(b){$('jumpPanel').open=false;go(+b.dataset.i)}};$('unanswered').onclick=()=>{$('jumpPanel').open=false;go(firstMissing())};
+function showReview(){if(state.submitted)return;if(Date.now()>=state.end)return finish(true);$('jumpPanel').open=false;const n=count();$('confirmText').textContent=n===N?'أكملتِ جميع الأسئلة. يمكنكِ مراجعة الاختيارات قبل التسليم.':'لديكِ '+(N-n)+' سؤال غير مكتمل. يمكنكِ العودة إليه أو تسليم الاختبار.';$('reviewCounts').innerHTML='<div><b>'+n+'</b>مكتملة</div><div class="missing-count"><b>'+(N-n)+'</b>غير مكتملة</div>';$('reviewMap').innerHTML='<div class="review-grid">'+state.layout.map((_,i)=>'<button type="button" class="'+(done(i)?'answered':'')+'" data-review="'+i+'">'+(i+1)+'<span>'+ (done(i)?'✓':'○')+'</span></button>').join('')+'</div>';$('yes').hidden=false;$('reviewMissing').hidden=n===N;$('reviewTimer').textContent='الوقت المتبقي: '+$('timer').textContent;if(!$('confirm').open)$('confirm').showModal()}
+$('reviewMap').onclick=e=>{const b=e.target.closest('button[data-review]');if(b){$('confirm').close();go(+b.dataset.review)}};$('submit').onclick=showReview;$('reviewOpen').onclick=showReview;$('no').onclick=()=>$('confirm').close();$('reviewMissing').onclick=()=>{$('confirm').close();go(firstMissing())};$('yes').onclick=()=>finish(false);
+function queueSave(){if(preview||!state?.layout||state.submitted)return;clearTimeout(saveTimer);saveTimer=setTimeout(flush,100)}
+async function flush(){if(preview||!state?.layout||state.submitted)return;if(saving)return savingPromise;if(state.savedRevision>=state.revision)return;const id=state.id,revision=state.revision,answers=JSON.parse(JSON.stringify(state.answers));saving=true;savingPromise=(async()=>{try{const j=await api('save',{revision,answers});if(state?.id!==id)return;if(j.submitted){received();return}state.savedRevision=Math.max(state.savedRevision,j.revision);persist()}catch{}finally{saving=false;if(state?.id===id&&!state.submitted&&state.savedRevision<state.revision){clearTimeout(saveTimer);saveTimer=setTimeout(flush,1200)}}})();return savingPromise}
+function tick(){if(!state||state.submitted)return;const seconds=Math.max(0,Math.ceil((state.end-Date.now())/1000));$('timer').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');$('timerbox').classList.toggle('warn',seconds<=60);if($('confirm').open)$('reviewTimer').textContent='الوقت المتبقي: '+$('timer').textContent;$('warning').textContent=(seconds<=60?'تبقّت دقيقة أو أقل. ':'')+(!preview&&state.savedRevision<state.revision?'جارٍ حفظ آخر الإجابات…':'');if(seconds===0){finish(true);return}if(!preview&&!checking&&Date.now()-lastCheck>3000){lastCheck=Date.now();checking=true;const id=state.id;api('session-status').then(j=>{if(j.submitted&&state?.id===id&&!state.submitted)received()}).catch(()=>{}).finally(()=>checking=false);if(state.savedRevision<state.revision)flush()}}
+function received(){if(!state)return;state.submitted=true;state.delivery='received';persist();showResults()}
+function finish(auto){if(!state||state.submitted)return;state.submitted=true;state.auto=auto;state.delivery='pending';persist();showResults()}
+async function send(){if(sending||!state||state.delivery==='received')return;sending=true;setDelivery();try{if(savingPromise)await savingPromise;if(preview){state.previewGrade=await previewGrade();state.delivery='received'}else{const j=await api('submit',{revision:state.revision,answers:state.answers});if(j.submitted){state.delivery='received';persist()}}}catch{}finally{sending=false;setDelivery()}}
+function setDelivery(){const sent=state.delivery==='received';$('deliveryStatus').classList.toggle('pending',!sent);$('deliveryStatus').textContent=preview?(sent?'نتيجتكِ: '+state.previewGrade.score+' / '+state.previewGrade.max_score+' — صحيحة: '+state.previewGrade.correct+'، خاطئة: '+state.previewGrade.wrong+'، بلا إجابة: '+state.previewGrade.unanswered+'. لم تُحفظ النتيجة.':sending?'جارٍ تصحيح المعاينة…':'تعذر التصحيح. أعيدي المحاولة.') :sent?'تم استلام المحاولة بنجاح. يمكنكِ إغلاق الصفحة.':sending?'جارٍ تسليم المحاولة…':'لم يتأكد تسليم المحاولة. تحققي من الإنترنت واضغطي إعادة الإرسال.';$('sendResult').hidden=sent;$('sendResult').disabled=sending;$('retryTest').hidden=!(sent&&(preview||testName(state.name)))}
+function showResults(){clearInterval(interval);clearTimeout(saveTimer);if($('confirm').open)$('confirm').close();document.body.classList.remove('exam-active');document.body.classList.add('result-active');$('welcome').hidden=true;$('introStats').hidden=true;$('exam').hidden=true;$('results').hidden=false;$('results').innerHTML='<div class="result-folio"><div class="result-top"><div class="kicker">التجديد والثقافة • إيصال التسليم</div><h2 id="resultName"></h2><p>اختبار '+esc(meta.title)+'</p></div><div class="result-inner"><div class="receipt-seal" aria-hidden="true">✓</div><h2 class="center">انتهت محاولتكِ</h2><p class="center muted">'+(preview?'انتهت المعاينة.':'ستطّلع المعلمة على نتيجتكِ بشكل خاص.')+'</p><div id="deliveryStatus" class="result-status" role="status"></div><button id="sendResult" class="full">إعادة الإرسال</button><button id="retryTest" class="full" hidden>بدء تجربة جديدة</button></div></div>';$('resultName').textContent=state.name;$('retryTest').onclick=()=>{if(reset())$('nameForm').requestSubmit()};$('sendResult').onclick=send;setDelivery();if(state.delivery!=='received')send();window.scrollTo(0,0)}
+window.addEventListener('online',()=>{if(state?.submitted)send();else flush()});document.addEventListener('visibilitychange',()=>{tick();if(!document.hidden&&state?.submitted)send()});
+welcome();if(preview){$('studentName').value='تجربة';}else if(state){$('studentName').value=state.name;if(state.submitted){if(!reset())showResults()}else if(state.layout)begin(state.name)}else api('status').then(j=>{if((!j.open||j.exam!==examCode)&&!state&&!starting){$('welcomeText').textContent='هذه الدورة مغلقة أو الرابط غير صالح.';$('start').disabled=true}}).catch(()=>{if(!state&&!starting){$('welcomeText').textContent='تعذر التحقق من رابط الاختبار. تحققي من الرابط والاتصال.'}});
+</script></body></html>
