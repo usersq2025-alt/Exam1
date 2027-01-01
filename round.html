@@ -138,7 +138,7 @@ body.result-active main>header,body.result-active #introStats{display:none}
 const RESULTS_ENDPOINT='https://lklmaioorbonivzgdjfk.supabase.co/functions/v1/submit-exam-round';
 const TEACHER_ENDPOINT='https://lklmaioorbonivzgdjfk.supabase.co/functions/v1/teacher-results-private';
 const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),examCode=params.get('exam'),roundId=params.get('round'),meta={omar:{title:'عمر بن عبد العزيز',n:20,d:420,max:50,point:2.5},hasan:{title:'الحسن البصري',n:16,d:420,max:40,point:2.5},hanifa:{title:'الإمام أبو حنيفة النعمان',n:20,d:720,max:100,point:5}}[examCode]||{title:'اختبار',n:20,d:720,max:100,point:5}, N=meta.n,DURATION=meta.d,storageKey='tabieen-round-'+roundId;document.title='اختبار '+meta.title;document.querySelector('header h1').textContent=meta.title;document.querySelectorAll('#introStats b').forEach((b,i)=>b.textContent=[N,DURATION/60,meta.max][i]);$('progress').setAttribute('aria-valuemax',N);$('timer').textContent=String(DURATION/60).padStart(2,'0')+':00';
-$('roundInstructions').textContent='لديكِ '+(DURATION/60)+' دقائق، ولكل سؤال '+meta.point+' درجات. تُحفظ الإجابات الرسمية تلقائيًا عند الاتصال بالإنترنت.';
+$('roundInstructions').textContent='لديكِ '+(DURATION/60)+(DURATION===720?' دقيقة، ولكل سؤال ':' دقائق، ولكل سؤال ')+meta.point+' درجات. تُحفظ الإجابات الرسمية تلقائيًا عند الاتصال بالإنترنت.';
 const previewToken=new URLSearchParams(location.hash.slice(1)).get('preview'),preview=!!previewToken;
 let bank=[],state=null,storageOK=true,interval,starting=false,saving=false,savingPromise=null,saveTimer,lastCheck=0,checking=false,sending=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -174,9 +174,9 @@ bank=j.bank;
 if(!layoutValid(state.layout))state.layout=makeLayout();
 if(j.revision>=state.revision){state.answers=j.answers;state.revision=j.revision}state.savedRevision=j.revision;
 state.end=Date.now()+Math.max(0,j.expires-j.server_now);state.index=Math.max(0,Math.min(N-1,state.index||0));state.visited=state.visited||[];persist();showExam();queueSave();
-}catch(e){if(e.code==='closed'){message('الاختبار مغلق حاليًا. ستتاح الأسئلة عند فتحه من الإدارة.');if(!state?.layout){state=null;try{localStorage.removeItem(storageKey)}catch{}}}else message('تعذّر الاتصال بالاختبار. تحققي من الإنترنت وحاولي مجددًا.')}
+}catch(e){if(e.code==='closed'){message('الاختبار مغلق حاليًا. ستتاح الأسئلة عند فتحه من الإدارة.');if(!state?.layout){state=null;try{localStorage.removeItem(storageKey)}catch{}}}else if(e.code==='preview-only'){message('للتجربة استخدمي زر معاينة وتصحيح من لوحة الإدارة.')}else message('تعذّر الاتصال بالاختبار. تحققي من الإنترنت وحاولي مجددًا.')}
 finally{starting=false;$('start').disabled=false;$('start').textContent=preview?'بدء المعاينة':state?.layout?'متابعة الاختبار':'بدء الاختبار'}}
-$('nameForm').onsubmit=e=>{e.preventDefault();const name=$('studentName').value.trim().replace(/\s+/g,' ');if(name.length<2||!/[\p{L}]/u.test(name)){message('يرجى كتابة اسمكِ الصحيح.');$('studentName').focus();return}begin(name)};
+$('nameForm').onsubmit=e=>{e.preventDefault();const name=$('studentName').value.trim().replace(/\s+/g,' ');if(name.length<2||!/[\p{L}]/u.test(name)){message('يرجى كتابة اسمكِ الصحيح.');$('studentName').focus();return}if(!preview&&testName(name)){message('للتجربة استخدمي زر معاينة وتصحيح من لوحة الإدارة.');return}begin(name)};
 function showExam(){document.body.classList.remove('result-active');document.body.classList.add('exam-active');$('welcome').hidden=true;$('introStats').hidden=true;$('results').hidden=true;$('exam').hidden=false;render();clearInterval(interval);interval=setInterval(tick,250);tick();$('questionPanel').scrollTop=0}
 function current(){const l=state.layout[state.index];return [bank[l.id],l.order,state.answers[l.id]]}
 function render(keepScroll=false){const top=$('questionPanel').scrollTop,[q,order,a]=current();const i=state.index;if(!state.visited.includes(i)){state.visited.push(i);persist()}
